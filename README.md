@@ -193,17 +193,3 @@ SELECT * FROM audit_log         ORDER BY audit_id    DESC LIMIT 3;
 - **Business rules:** closing before resolving, editing a closed ticket, early feedback, resolving by the wrong technician, duplicate escalation level
 - **Transactions and concurrency:** rollback, savepoint, `FOR UPDATE` blocking, lost update prevention, deadlock (error 1213)
 
-## Screenshots
-
-> Add your screenshots to a `docs/screenshots/` folder and reference them here.
-
-```markdown
-![Dashboard](docs/screenshots/dashboard.png)
-![EER Diagram](docs/screenshots/eer.png)
-```
-
-## Author
-
-**Your Name**
-Roll No. / Course: ETCCMS304 - Database Management Systems
-GitHub: [@your-username](https://github.com/your-username)
